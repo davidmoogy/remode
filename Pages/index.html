@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Main page</title>
+    <link rel="stylesheet" href="../bootstrap-5.2.3-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<section class="background">
+    <div class="container">
+        <header class="header-nav">
+            <a href="index.html" class="logo">
+                <img src="../Assets/logo.svg" alt="ReDe Logo">
+            </a>
+            
+            <!-- Mobile Toggle Button -->
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="toggle-bar"></span>
+                <span class="toggle-bar"></span>
+                <span class="toggle-bar"></span>
+            </button>
+            
+            <!-- Navigation Menu -->
+            <nav class="nav-menu" id="navMenu">
+                <button class="nav-close" id="navClose" aria-label="Close navigation">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+                
+                <ul class="nav-list">
+                    <li class="nav-item dropdown">
+                        <a href="about-us.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false" data-translate="nav_about">
+                            ABOUT US
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="about-us.html" data-translate="nav_story">Our Story</a></li>
+                            <li><a class="dropdown-item" href="about-us.html" data-translate="nav_team">Our Team</a></li>
+                            <li><a class="dropdown-item" href="about-us.html" data-translate="nav_mission">Our Mission</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="partners.html" class="nav-link" data-translate="nav_partners">PARTNERS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="results.html" class="nav-link" data-translate="nav_results">RESULTS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="news.html" class="nav-link" data-translate="nav_news">NEWS</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <!-- Overlay for mobile -->
+            <div class="nav-overlay" id="navOverlay"></div>
+            
+            <!-- Language Switcher -->
+            <div class="language-switcher">
+                <button class="lang-btn active" id="langEn" data-lang="en">
+                    EN
+                </button>
+                <button class="lang-btn" id="langGe" data-lang="ge">
+                    <img src="../Assets/flag.svg" alt="Georgian Flag">
+                </button>
+            </div>
+        </header>
+        
+        <!-- Hero Carousel -->
+        <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="carousel-content">
+                        <h1>Remode</h1>
+                        <p data-translate="hero_subtitle">Explore Resilience Indicators To Be<br>Applied In Mountain Destinations</p>
+                        <a href="#" class="btn-view-more" data-translate="btn_view_more">view more</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-content">
+                      <h1>Remode</h1>
+                      <p data-translate="hero_subtitle">Explore Resilience Indicators To Be<br>Applied In Mountain Destinations</p>
+                      <a href="#" class="btn-view-more" data-translate="btn_view_more">view more</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-content">
+                      <h1>Remode</h1>
+                      <p data-translate="hero_subtitle">Explore Resilience Indicators To Be<br>Applied In Mountain Destinations</p>
+                      <a href="#" class="btn-view-more" data-translate="btn_view_more">view more</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-arrow">
+                    <img src="../Assets/arr1.svg" alt="">
+                </span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-arrow">
+                    <img src="../Assets/arr2.svg" alt="">
+                </span>
+            </button>
+        </div>
+    </div>
+</section>
+
+<section class="everyhing">
+     <div class="container">
+         <section class="about-us">
+             <h2 class="about-title" data-translate="about_title">ABOUT US</h2>
+             <div class="about-content">
+                 <div class="about-image">
+                     <img src="../Assets/mountain.svg" alt="Mountain landscape">
+                 </div>
+                 <div class="about-text">
+                     <p data-translate="about_p1">We are dedicated to studying the resilience of mountain tourism destinations in the Alps (Austria) and the Caucasus (Georgia). Our interdisciplinary approach brings together tourism management, social and economic geography, and sociology to understand how destinations can better adapt to and recover from crises.</p>
+                     <p data-translate="about_p2">At the heart of our work is the development of a practical resilience index with measurable indicators that can be applied across mountain destinations. By working closely with local stakeholders from the very beginning, we ensure that the research reflects real needs, perspectives, and priorities. This participatory approach allows us not only to study resilience but also to co-create strategies that empower communities and destination managers to build long-term sustainability.</p>
+                     <a href="#" class="btn-about-more">
+                         <span data-translate="btn_view_more">view more</span>
+                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <circle cx="12" cy="12" r="11.75" stroke="white" stroke-width="0.5"/>
+                          <path d="M8 16L16 8M16 8H8M16 8V16" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                          </svg>
+                          
+                     </a>
+                 </div>
+             </div>
+         </section>
+     </div>
+</section>
+<section class="company-objectives">
+    <div class="container">
+        <h2 class="objectives-title" data-translate="objectives_title">COMPANY OBJECTIVES</h2>
+        
+        <div class="objectives-grid">
+            <!-- Row 1 -->
+            <div id="a" class="objective-card card-yellow">
+                <div class="objective-icon icon-blue">
+                    <img src="../Assets/lupa.svg" alt="Research icon">
+                </div>
+                <h3 class="objective-heading heading-black" data-translate="obj_research">PARTICIPATORY<br>RESEARCH</h3>
+                <p class="objective-text" data-translate="obj_research_text">Conduct workshops, focus groups, and visioning/scenario planning sessions with local stakeholders to explore their needs, perceptions, and priorities.</p>
+            </div>
+            
+            <div id="b" class="objective-card card-white">
+                <div class="objective-icon icon-blue">
+                    <img src="../Assets/wre.svg" alt="Building icon">
+                </div>
+                <h3 class="objective-heading heading-blue" data-translate="obj_capacity">CAPACITY BUILDING</h3>
+                <p class="objective-text" data-translate="obj_capacity_text">Support higher education by integrating findings into doctoral training and research-informed teaching. Strengthen academic cooperation between the University of Innsbruck (UIBK) and Tbilisi State University</p>
+            </div>
+            
+            <div id="c" class="objective-card card-lightblue">
+                <div class="objective-icon icon-gold">
+                    <img src="../Assets/binokli.svg" alt="Engagement icon">
+                </div>
+                <h3 class="objective-heading heading-gold" data-translate="obj_stakeholders">STAKEHOLDERS<br>ENGAGEMENT</h3>
+                <p class="objective-text" data-translate="obj_stakeholders_text">Involve mountain tourism destinations Mestia DMO (Georgia) and Kaunertal DMO Tiroler Oberland (Austria) from the very beginning of the research.</p>
+            </div>
+            
+            <!-- Row 2 -->
+            <div id="c" class="objective-card card-lightyellow">
+                <div class="objective-icon icon-gold">
+                    <img src="../Assets/binokli.svg" alt="Engagement icon">
+                </div>
+                <h3 class="objective-heading heading-gold" data-translate="obj_stakeholders">STAKEHOLDERS<br>ENGAGEMENT</h3>
+                <p class="objective-text" data-translate="obj_stakeholders_text">Involve mountain tourism destinations Mestia DMO (Georgia) and Kaunertal DMO Tiroler Oberland (Austria) from the very beginning of the research.</p>
+            </div>
+            
+            <div id="a" class="objective-card card-white">
+                <div class="objective-icon icon-blue">
+                    <img src="../Assets/lupa.svg" alt="Research icon">
+                </div>
+                <h3 class="objective-heading heading-black" data-translate="obj_research">PARTICIPATORY<br>RESEARCH</h3>
+                <p class="objective-text" data-translate="obj_research_text">Conduct workshops, focus groups, and visioning/scenario planning sessions with local stakeholders to explore their needs, perceptions, and priorities.</p>
+            </div>
+            
+            <div id="b" class="objective-card card-lightblue">
+                <div class="objective-icon icon-blue">
+                    <img src="../Assets/wre.svg" alt="Building icon">
+                </div>
+                <h3 class="objective-heading heading-blue" data-translate="obj_capacity">CAPACITY BUILDING</h3>
+                <p class="objective-text" data-translate="obj_capacity_text">Support higher education by integrating findings into doctoral training and research-informed teaching. Strengthen academic cooperation between the University of Innsbruck (UIBK) and Tbilisi State University</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="Meet-our-team">
+    <div class="container">
+        <div class="team-header">
+            <h2 class="team-title" data-translate="team_title">MEET OUR TEAM</h2>
+            <div class="team-nav-arrows">
+                <button class="team-arrow-btn" id="teamPrev">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17 9L0.999999 9M0.999999 9L9 17M0.999999 9L9 1" stroke="#7C7C7C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    
+                </button>
+                <button class="team-arrow-btn" id="teamNext">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1 9H17M17 9L9 1M17 9L9 17" stroke="#7C7C7C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    
+                </button>
+            </div>
+        </div>
+        
+        <div id="teamCarousel" class="carousel slide" data-bs-ride="false">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="team-cards-row">
+                        <!-- Team Card 1 -->
+                        <div class="team-card">
+                            <div class="team-card-inner">
+                                <div class="team-photo">
+                                    <img src="../Assets/sara.svg" alt="Sarah Schönherr">
+                                </div>
+                                <div class="team-info">
+                                    <h3 class="team-name">Sarah Schönherr</h3>
+                                    <p class="team-position">Post Doc University Assistant</p>
+                                    <div class="team-divider"></div>
+                                    <p class="team-university">University Of Innsbruck - Department Of Management & Marketing - SME & Tourism</p>
+                                    <div class="team-actions">
+                                        <a href="#" class="btn-team-more">view more</a>
+                                        <div class="team-socials">
+                                            <a href="#" class="social-icon"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                              <g clip-path="url(#clip0_48_1053)">
+                                              <path d="M15.246 21.4141V14.8826H17.4248L17.8393 12.178H15.246V10.4239C15.246 9.68578 15.6099 8.96287 16.7676 8.96287H17.9455V6.6627C17.9455 6.6627 16.8738 6.48071 15.8526 6.48071C13.7193 6.48071 12.324 7.77487 12.324 10.1155V12.173H9.948V14.8776H12.324V21.409H15.246V21.4141Z" fill="#1578AE"/>
+                                              <path d="M13.9535 27.6524C21.5198 27.6524 27.6534 21.5188 27.6534 13.9526C27.6534 6.38633 21.5198 0.252686 13.9535 0.252686C6.3873 0.252686 0.253662 6.38633 0.253662 13.9526C0.253662 21.5188 6.3873 27.6524 13.9535 27.6524Z" stroke="#1578AE" stroke-width="0.50553" stroke-miterlimit="10"/>
+                                              </g>
+                                              <defs>
+                                              <clipPath id="clip0_48_1053">
+                                              <rect width="27.9002" height="27.9002" fill="white"/>
+                                              </clipPath>
+                                              </defs>
+                                              </svg>
+                                              </a>
+                                            <a href="#" class="social-icon"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                              <g clip-path="url(#clip0_48_1056)">
+                                              <path d="M17.6328 9.47852C17.1829 9.47852 16.8189 9.8425 16.8189 10.2924C16.8189 10.7423 17.1829 11.1063 17.6328 11.1063C18.0827 11.1063 18.4467 10.7423 18.4467 10.2924C18.4467 9.8425 18.0827 9.47852 17.6328 9.47852Z" fill="#1578AE"/>
+                                              <path d="M14.009 10.5251C12.1183 10.5251 10.5815 12.062 10.5815 13.9526C10.5815 15.8433 12.1183 17.3801 14.009 17.3801C15.8997 17.3801 17.4365 15.8433 17.4365 13.9526C17.4365 12.062 15.8997 10.5251 14.009 10.5251ZM14.009 16.1466C12.8008 16.1466 11.815 15.1609 11.815 13.9526C11.815 12.7444 12.8008 11.7586 14.009 11.7586C15.2172 11.7586 16.203 12.7444 16.203 13.9526C16.203 15.1609 15.2172 16.1466 14.009 16.1466Z" fill="#1578AE"/>
+                                              <path d="M16.7273 20.9087H11.1715C8.8663 20.9087 6.99078 19.0332 6.99078 16.728V11.1722C6.99078 8.86697 8.8663 6.99146 11.1715 6.99146H16.7273C19.0325 6.99146 20.908 8.86697 20.908 11.1722V16.728C20.908 19.0332 19.0325 20.9087 16.7273 20.9087ZM11.1715 8.30583C9.58921 8.30583 8.30011 9.59494 8.30011 11.1772V16.733C8.30011 18.3153 9.58921 19.6044 11.1715 19.6044H16.7273C18.3096 19.6044 19.5987 18.3153 19.5987 16.733V11.1772C19.5987 9.59494 18.3096 8.30583 16.7273 8.30583H11.1715Z" fill="#1578AE"/>
+                                              <path d="M13.9538 27.6524C21.52 27.6524 27.6537 21.5188 27.6537 13.9526C27.6537 6.38633 21.52 0.252686 13.9538 0.252686C6.38755 0.252686 0.253906 6.38633 0.253906 13.9526C0.253906 21.5188 6.38755 27.6524 13.9538 27.6524Z" stroke="#1578AE" stroke-width="0.50553" stroke-miterlimit="10"/>
+                                              </g>
+                                              <defs>
+                                              <clipPath id="clip0_48_1056">
+                                              <rect width="27.9002" height="27.9002" fill="white"/>
+                                              </clipPath>
+                                              </defs>
+                                              </svg>
+                                              </a>
+                                            <a href="#" class="social-icon"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                              <g clip-path="url(#clip0_48_1062)">
+                                              <path d="M21.6423 11.9407C21.6423 10.0753 20.1307 8.56372 18.2653 8.56372H9.63591C7.77051 8.56372 6.25897 10.0753 6.25897 11.9407V15.9546C6.25897 17.82 7.77051 19.3315 9.63591 19.3315H18.2653C20.1307 19.3315 21.6423 17.82 21.6423 15.9546V11.9407ZM16.5667 14.2509L12.6994 16.1669C12.5478 16.2478 12.0321 16.1366 12.0321 15.9647V12.0367C12.0321 11.8598 12.5528 11.7536 12.7045 11.8396L16.41 13.8566C16.5667 13.9426 16.7285 14.1701 16.5718 14.256L16.5667 14.2509Z" fill="#1578AE"/>
+                                              <path d="M13.9535 27.6524C21.5197 27.6524 27.6533 21.5188 27.6533 13.9526C27.6533 6.38633 21.5197 0.252686 13.9535 0.252686C6.38724 0.252686 0.253601 6.38633 0.253601 13.9526C0.253601 21.5188 6.38724 27.6524 13.9535 27.6524Z" stroke="#1578AE" stroke-width="0.50553" stroke-miterlimit="10"/>
+                                              </g>
+                                              <defs>
+                                              <clipPath id="clip0_48_1062">
+                                              <rect width="27.9002" height="27.9002" fill="white"/>
+                                              </clipPath>
+                                              </defs>
+                                              </svg>
+                                              </a>
+                                            <a href="#" class="social-icon"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                              <g clip-path="url(#clip0_48_1065)">
+                                              <path d="M7.26539 11.6324H10.1368V20.8482H7.26539V11.6324ZM8.7011 7.05225C9.62116 7.05225 10.3643 7.79538 10.3643 8.71039C10.3643 9.6254 9.62116 10.3736 8.7011 10.3736C7.78103 10.3736 7.0379 9.63045 7.0379 8.71039C7.0379 7.79032 7.78103 7.05225 8.7011 7.05225Z" fill="#1578AE"/>
+                                              <path d="M11.9321 11.6324H14.6822V12.8912H14.7175C15.1017 12.1683 16.037 11.3999 17.4322 11.3999C20.334 11.3999 20.8698 13.3058 20.8698 15.793V20.8483H18.0085V16.3642C18.0085 15.2925 17.9883 13.9174 16.5172 13.9174C15.0461 13.9174 14.7984 15.0802 14.7984 16.2833V20.8432H11.9371V11.6274L11.9321 11.6324Z" fill="#1578AE"/>
+                                              <path d="M13.9537 27.6524C21.5199 27.6524 27.6536 21.5188 27.6536 13.9526C27.6536 6.38633 21.5199 0.252686 13.9537 0.252686C6.38749 0.252686 0.253845 6.38633 0.253845 13.9526C0.253845 21.5188 6.38749 27.6524 13.9537 27.6524Z" stroke="#1578AE" stroke-width="0.50553" stroke-miterlimit="10"/>
+                                              </g>
+                                              <defs>
+                                              <clipPath id="clip0_48_1065">
+                                              <rect width="27.9002" height="27.9002" fill="white"/>
+                                              </clipPath>
+                                              </defs>
+                                              </svg>
+                                              </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Team Card 2 -->
+                        <div class="team-card">
+                            <div class="team-card-inner">
+                                <div class="team-photo">
+                                    <img src="../Assets/lukas.svg" alt="Lukas Graiff">
+                                </div>
+                                <div class="team-info">
+                                    <h3 class="team-name">Lukas Graiff</h3>
+                                    <p class="team-position">Post Doc University Assistant</p>
+                                    <div class="team-divider"></div>
+                                    <p class="team-university">University Of Innsbruck - Department Of Sport Science</p>
+                                    <div class="team-actions">
+                                        <a href="#" class="btn-team-more">view more</a>
+                                        <div class="team-socials">
+                                          <a href="#" class="social-icon"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <g clip-path="url(#clip0_48_1053)">
+                                            <path d="M15.246 21.4141V14.8826H17.4248L17.8393 12.178H15.246V10.4239C15.246 9.68578 15.6099 8.96287 16.7676 8.96287H17.9455V6.6627C17.9455 6.6627 16.8738 6.48071 15.8526 6.48071C13.7193 6.48071 12.324 7.77487 12.324 10.1155V12.173H9.948V14.8776H12.324V21.409H15.246V21.4141Z" fill="#1578AE"/>
+                                            <path d="M13.9535 27.6524C21.5198 27.6524 27.6534 21.5188 27.6534 13.9526C27.6534 6.38633 21.5198 0.252686 13.9535 0.252686C6.3873 0.252686 0.253662 6.38633 0.253662 13.9526C0.253662 21.5188 6.3873 27.6524 13.9535 27.6524Z" stroke="#1578AE" stroke-width="0.50553" stroke-miterlimit="10"/>
+                                            </g>
+                                            <defs>
+                                            <clipPath id="clip0_48_1053">
+                                            <rect width="27.9002" height="27.9002" fill="white"/>
+                                            </clipPath>
+                                            </defs>
+                                            </svg>
+                                            </a>
+                                            <a href="#" class="social-icon"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                              <g clip-path="url(#clip0_48_1056)">
+                                              <path d="M17.6328 9.47852C17.1829 9.47852 16.8189 9.8425 16.8189 10.2924C16.8189 10.7423 17.1829 11.1063 17.6328 11.1063C18.0827 11.1063 18.4467 10.7423 18.4467 10.2924C18.4467 9.8425 18.0827 9.47852 17.6328 9.47852Z" fill="#1578AE"/>
+                                              <path d="M14.009 10.5251C12.1183 10.5251 10.5815 12.062 10.5815 13.9526C10.5815 15.8433 12.1183 17.3801 14.009 17.3801C15.8997 17.3801 17.4365 15.8433 17.4365 13.9526C17.4365 12.062 15.8997 10.5251 14.009 10.5251ZM14.009 16.1466C12.8008 16.1466 11.815 15.1609 11.815 13.9526C11.815 12.7444 12.8008 11.7586 14.009 11.7586C15.2172 11.7586 16.203 12.7444 16.203 13.9526C16.203 15.1609 15.2172 16.1466 14.009 16.1466Z" fill="#1578AE"/>
+                                              <path d="M16.7273 20.9087H11.1715C8.8663 20.9087 6.99078 19.0332 6.99078 16.728V11.1722C6.99078 8.86697 8.8663 6.99146 11.1715 6.99146H16.7273C19.0325 6.99146 20.908 8.86697 20.908 11.1722V16.728C20.908 19.0332 19.0325 20.9087 16.7273 20.9087ZM11.1715 8.30583C9.58921 8.30583 8.30011 9.59494 8.30011 11.1772V16.733C8.30011 18.3153 9.58921 19.6044 11.1715 19.6044H16.7273C18.3096 19.6044 19.5987 18.3153 19.5987 16.733V11.1772C19.5987 9.59494 18.3096 8.30583 16.7273 8.30583H11.1715Z" fill="#1578AE"/>
+                                              <path d="M13.9538 27.6524C21.52 27.6524 27.6537 21.5188 27.6537 13.9526C27.6537 6.38633 21.52 0.252686 13.9538 0.252686C6.38755 0.252686 0.253906 6.38633 0.253906 13.9526C0.253906 21.5188 6.38755 27.6524 13.9538 27.6524Z" stroke="#1578AE" stroke-width="0.50553" stroke-miterlimit="10"/>
+                                              </g>
+                                              <defs>
+                                              <clipPath id="clip0_48_1056">
+                                              <rect width="27.9002" height="27.9002" fill="white"/>
+                                              </clipPath>
+                                              </defs>
+                                              </svg>
+                                              </a>
+                                              <a href="#" class="social-icon"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g clip-path="url(#clip0_48_1062)">
+                                                <path d="M21.6423 11.9407C21.6423 10.0753 20.1307 8.56372 18.2653 8.56372H9.63591C7.77051 8.56372 6.25897 10.0753 6.25897 11.9407V15.9546C6.25897 17.82 7.77051 19.3315 9.63591 19.3315H18.2653C20.1307 19.3315 21.6423 17.82 21.6423 15.9546V11.9407ZM16.5667 14.2509L12.6994 16.1669C12.5478 16.2478 12.0321 16.1366 12.0321 15.9647V12.0367C12.0321 11.8598 12.5528 11.7536 12.7045 11.8396L16.41 13.8566C16.5667 13.9426 16.7285 14.1701 16.5718 14.256L16.5667 14.2509Z" fill="#1578AE"/>
+                                                <path d="M13.9535 27.6524C21.5197 27.6524 27.6533 21.5188 27.6533 13.9526C27.6533 6.38633 21.5197 0.252686 13.9535 0.252686C6.38724 0.252686 0.253601 6.38633 0.253601 13.9526C0.253601 21.5188 6.38724 27.6524 13.9535 27.6524Z" stroke="#1578AE" stroke-width="0.50553" stroke-miterlimit="10"/>
+                                                </g>
+                                                <defs>
+                                                <clipPath id="clip0_48_1062">
+                                                <rect width="27.9002" height="27.9002" fill="white"/>
+                                                </clipPath>
+                                                </defs>
+                                                </svg>
+                                                </a>
+                                                <a href="#" class="social-icon"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                  <g clip-path="url(#clip0_48_1065)">
+                                                  <path d="M7.26539 11.6324H10.1368V20.8482H7.26539V11.6324ZM8.7011 7.05225C9.62116 7.05225 10.3643 7.79538 10.3643 8.71039C10.3643 9.6254 9.62116 10.3736 8.7011 10.3736C7.78103 10.3736 7.0379 9.63045 7.0379 8.71039C7.0379 7.79032 7.78103 7.05225 8.7011 7.05225Z" fill="#1578AE"/>
+                                                  <path d="M11.9321 11.6324H14.6822V12.8912H14.7175C15.1017 12.1683 16.037 11.3999 17.4322 11.3999C20.334 11.3999 20.8698 13.3058 20.8698 15.793V20.8483H18.0085V16.3642C18.0085 15.2925 17.9883 13.9174 16.5172 13.9174C15.0461 13.9174 14.7984 15.0802 14.7984 16.2833V20.8432H11.9371V11.6274L11.9321 11.6324Z" fill="#1578AE"/>
+                                                  <path d="M13.9537 27.6524C21.5199 27.6524 27.6536 21.5188 27.6536 13.9526C27.6536 6.38633 21.5199 0.252686 13.9537 0.252686C6.38749 0.252686 0.253845 6.38633 0.253845 13.9526C0.253845 21.5188 6.38749 27.6524 13.9537 27.6524Z" stroke="#1578AE" stroke-width="0.50553" stroke-miterlimit="10"/>
+                                                  </g>
+                                                  <defs>
+                                                  <clipPath id="clip0_48_1065">
+                                                  <rect width="27.9002" height="27.9002" fill="white"/>
+                                                  </clipPath>
+                                                  </defs>
+                                                  </svg>
+                                                  </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="carousel-item">
+                    <div class="team-cards-row">
+                        <!-- Team Card 3 -->
+                        <div class="team-card">
+                            <div class="team-card-inner">
+                                <div class="team-photo">
+                                    <img src="../Assets/person3.jpg" alt="Team Member">
+                                </div>
+                                <div class="team-info">
+                                    <h3 class="team-name">Anna Mueller</h3>
+                                    <p class="team-position">Research Associate</p>
+                                    <div class="team-divider"></div>
+                                    <p class="team-university">University Of Innsbruck - Department Of Geography</p>
+                                    <div class="team-actions">
+                                        <a href="#" class="btn-team-more">view more</a>
+                                        <div class="team-socials">
+                                            <a href="#" class="social-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke="#1578AE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                                            <a href="#" class="social-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="#1578AE" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="#1578AE" stroke-width="1.5"/><circle cx="18" cy="6" r="1" fill="#1578AE"/></svg></a>
+                                            <a href="#" class="social-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" stroke="#1578AE" stroke-width="1.5"/><polygon points="9.75,15.02 15.5,11.75 9.75,8.48" stroke="#1578AE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                                            <a href="#" class="social-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" stroke="#1578AE" stroke-width="1.5"/><rect x="2" y="9" width="4" height="12" stroke="#1578AE" stroke-width="1.5"/><circle cx="4" cy="4" r="2" stroke="#1578AE" stroke-width="1.5"/></svg></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Team Card 4 -->
+                        <div class="team-card">
+                            <div class="team-card-inner">
+                                <div class="team-photo">
+                                    <img src="../Assets/person4.jpg" alt="Team Member">
+                                </div>
+                                <div class="team-info">
+                                    <h3 class="team-name">Thomas Weber</h3>
+                                    <p class="team-position">Senior Researcher</p>
+                                    <div class="team-divider"></div>
+                                    <p class="team-university">Tbilisi State University - Faculty of Economics</p>
+                                    <div class="team-actions">
+                                        <a href="#" class="btn-team-more">view more</a>
+                                        <div class="team-socials">
+                                            <a href="#" class="social-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke="#1578AE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                                            <a href="#" class="social-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="#1578AE" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="#1578AE" stroke-width="1.5"/><circle cx="18" cy="6" r="1" fill="#1578AE"/></svg></a>
+                                            <a href="#" class="social-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" stroke="#1578AE" stroke-width="1.5"/><polygon points="9.75,15.02 15.5,11.75 9.75,8.48" stroke="#1578AE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                                            <a href="#" class="social-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" stroke="#1578AE" stroke-width="1.5"/><rect x="2" y="9" width="4" height="12" stroke="#1578AE" stroke-width="1.5"/><circle cx="4" cy="4" r="2" stroke="#1578AE" stroke-width="1.5"/></svg></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="news">
+    <div class="container">
+        <div class="news-header">
+            <h2 class="news-title" data-translate="news_title">NEWS</h2>
+            <div class="news-nav-arrows">
+                <button class="news-arrow-btn" id="newsPrev">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17 9L0.999999 9M0.999999 9L9 17M0.999999 9L9 1" stroke="#7C7C7C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <button class="news-arrow-btn" id="newsNext">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 9H17M17 9L9 1M17 9L9 17" stroke="#7C7C7C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <div id="newsCarousel" class="carousel slide" data-bs-ride="false">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="news-cards-row">
+                        <!-- News Card 1 -->
+                        <div class="news-card">
+                            <div class="news-image">
+                                <img src="../Assets/news1.svg" alt="Report 1st Project Year">
+                            </div>
+                            <div class="news-content">
+                                <h3 class="news-card-title">Report 1st Project Year</h3>
+                                <div class="news-divider"></div>
+                                <p class="news-description">University Of Innsbruck - Department Of Management & Marketing - SME & Tourism</p>
+                                <div class="news-footer">
+                                    <a href="#" class="btn-news-more">view more</a>
+                                    <span class="news-date">21 July 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- News Card 2 -->
+                        <div class="news-card">
+                            <div class="news-image">
+                                <img src="../Assets/news2.svg" alt="Stakeholder Visit">
+                            </div>
+                            <div class="news-content">
+                                <h3 class="news-card-title">Stakeholder Visit/Exchange In Innsbruck/Kaunertal</h3>
+                                <div class="news-divider"></div>
+                                <p class="news-description">University Of Innsbruck - Department Of Management & Marketing</p>
+                                <div class="news-footer">
+                                    <a href="#" class="btn-news-more">view more</a>
+                                    <span class="news-date">21 July 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="carousel-item">
+                    <div class="news-cards-row">
+                        <!-- News Card 3 -->
+                        <div class="news-card">
+                            <div class="news-image">
+                                <img src="../Assets/news3.jpg" alt="News Item">
+                            </div>
+                            <div class="news-content">
+                                <h3 class="news-card-title">Research Workshop Results</h3>
+                                <div class="news-divider"></div>
+                                <p class="news-description">Tbilisi State University - Faculty of Economics and Business</p>
+                                <div class="news-footer">
+                                    <a href="#" class="btn-news-more">view more</a>
+                                    <span class="news-date">15 August 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- News Card 4 -->
+                        <div class="news-card">
+                            <div class="news-image">
+                                <img src="../Assets/news4.jpg" alt="News Item">
+                            </div>
+                            <div class="news-content">
+                                <h3 class="news-card-title">Community Engagement Session</h3>
+                                <div class="news-divider"></div>
+                                <p class="news-description">University Of Innsbruck - Department Of Geography</p>
+                                <div class="news-footer">
+                                    <a href="#" class="btn-news-more">view more</a>
+                                    <span class="news-date">10 September 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Scroll to Top Button -->
+<button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+    <svg class="progress-ring" width="54" height="54" viewBox="0 0 54 54">
+        <circle class="progress-ring-bg" cx="27" cy="27" r="25" fill="none" stroke="#e0e0e0" stroke-width="3"/>
+        <circle class="progress-ring-circle" cx="27" cy="27" r="25" fill="none" stroke="#1578AE" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+    <svg class="arrow-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+        <path d="M10 16V4M10 4L4 10M10 4L16 10" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+</button>
+
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-content">
+            <!-- Logo Section -->
+            <div class="footer-logo">
+                <img src="../Assets/footer.svg" alt="ReMoDe Logo">
+            </div>
+            
+            <!-- Contact Section -->
+            <div class="footer-contact">
+                <h3 class="footer-title" data-translate="footer_contact">CONTACT</h3>
+                <div class="contact-info">
+                    <p>remode@info.com</p>
+                    <p>+995 55 55 55</p>
+                    <br>
+                    <p data-translate="footer_address">Adress line #22</p>
+                    <p data-translate="footer_city">City, Country</p>
+                </div>
+            </div>
+            
+            <!-- LinkedIn Section -->
+            <div class="footer-linkedin">
+                <a href="#" class="linkedin-item">
+                    <span class="linkedin-icon">in</span>
+                    <span>Scien</span>
+                </a>
+                <a href="#" class="linkedin-item">
+                    <span class="linkedin-icon">in</span>
+                    <span>Universität<br>Innsbruck</span>
+                </a>
+            </div>
+            
+            <!-- Supported By Section -->
+            <div class="footer-supported">
+                <h3 class="footer-title" data-translate="footer_supported">SUPPORTED BY</h3>
+                <div class="supported-content">
+                    <div class="appear-logo">
+                        <img src="../Assets/apear.svg" alt="APPEAR Logo">
+                    </div>
+                    <p class="supported-text" data-translate="footer_supported_text">The project is funded by the Austrian Partnership Programme in Higher Education and Research for Development – APPEAR. APPEAR is a programme of the Austrian Development Cooperation and is implemented by the OeAD.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<section class="end">
+    <p>© Created by Integrals</p>
+</section>
+<script src="../bootstrap-5.2.3-dist/js/bootstrap.bundle.min.js"></script>
+<script src="../index.js"></script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Main page</title>
+    <link rel="stylesheet" href="../bootstrap-5.2.3-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<section class="backgroundls">
+    <div class="container">
+        <header class="header-nav">
+            <a href="index.html" class="logo">
+                <img src="../Assets/logo.svg" alt="ReDe Logo">
+            </a>
+            
+            <!-- Mobile Toggle Button -->
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="toggle-bar"></span>
+                <span class="toggle-bar"></span>
+                <span class="toggle-bar"></span>
+            </button>
+            
+            <!-- Navigation Menu -->
+            <nav class="nav-menu" id="navMenu">
+                <button class="nav-close" id="navClose" aria-label="Close navigation">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+                
+                <ul class="nav-list">
+                    <li class="nav-item dropdown">
+                        <a href="about-us.html" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false" data-translate="nav_about">
+                            ABOUT US
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="about-us.html" data-translate="nav_story">Our Story</a></li>
+                            <li><a class="dropdown-item" href="about-us.html" data-translate="nav_team">Our Team</a></li>
+                            <li><a class="dropdown-item" href="about-us.html" data-translate="nav_mission">Our Mission</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="partners.html" class="nav-link" data-translate="nav_partners">PARTNERS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="results.html" class="nav-link" data-translate="nav_results">RESULTS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="news.html" class="nav-link" data-translate="nav_news">NEWS</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <!-- Overlay for mobile -->
+            <div class="nav-overlay" id="navOverlay"></div>
+            
+            <!-- Language Switcher -->
+            <div class="language-switcher">
+                <button class="lang-btn active" id="langEn" data-lang="en">
+                    EN
+                </button>
+                <button class="lang-btn" id="langGe" data-lang="ge">
+                    <img src="../Assets/flag.svg" alt="Georgian Flag">
+                </button>
+            </div>
+        </header>
+</section>
+
+<section class="results-section">
+    <div class="container">
+        <h1 class="results-title">RESULTS</h1>
+        
+        <div class="results-grid">
+            <!-- Result Card 1 -->
+            <div class="result-card">
+                <div class="result-header result-header-blue">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10" stroke="white" stroke-width="1.5"/>
+                        <path d="M8 14L10 12L12 14L16 10" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Resilience Index</span>
+                </div>
+                <div class="result-body">
+                    <div class="result-image">
+                        <img src="../Assets/news1.svg" alt="Resilience Index">
+                    </div>
+                    <div class="result-content">
+                        <p class="result-description">University Of Innsbruck - Department Of Management & Marketing - SME & Tourism</p>
+                        <div class="result-footer">
+                            <a href="#" class="btn-result-more">view more</a>
+                            <span class="result-date">21 July 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Result Card 2 -->
+            <div class="result-card">
+                <div class="result-header result-header-gold">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10" stroke="#5a4a1a" stroke-width="1.5"/>
+                        <path d="M8 14L10 12L12 14L16 10" stroke="#5a4a1a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Digital Resilience Platform (DRP)</span>
+                </div>
+                <div class="result-body">
+                    <div class="result-image">
+                        <img src="../Assets/news1.svg" alt="Digital Resilience Platform">
+                    </div>
+                    <div class="result-content">
+                        <p class="result-description">University Of Innsbruck - Department Of Management & Marketing - SME & Tourism</p>
+                        <div class="result-footer">
+                            <a href="#" class="btn-result-more">view more</a>
+                            <span class="result-date">21 July 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="results-grid">
+            <!-- Result Card 1 -->
+            <div class="result-card">
+                <div class="result-header result-header-blue">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10" stroke="white" stroke-width="1.5"/>
+                        <path d="M8 14L10 12L12 14L16 10" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Documentary film</span>
+                </div>
+                <div class="result-body">
+                    <div class="result-image">
+                        <img src="../Assets/news1.svg" alt="Resilience Index">
+                    </div>
+                    <div class="result-content">
+                        <p class="result-description">University Of Innsbruck - Department Of Management & Marketing - SME & Tourism</p>
+                        <div class="result-footer">
+                            <a href="#" class="btn-result-more">view more</a>
+                            <span class="result-date">21 July 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Result Card 2 -->
+            <div class="result-card">
+                <div class="result-header result-header-gold">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10" stroke="#5a4a1a" stroke-width="1.5"/>
+                        <path d="M8 14L10 12L12 14L16 10" stroke="#5a4a1a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Digital Resilience Platform (DRP)</span>
+                </div>
+                <div class="result-body">
+                    <div class="result-image">
+                        <img src="../Assets/news1.svg" alt="Digital Resilience Platform">
+                    </div>
+                    <div class="result-content">
+                        <p class="result-description">University Of Innsbruck - Department Of Management & Marketing - SME & Tourism</p>
+                        <div class="result-footer">
+                            <a href="#" class="btn-result-more">view more</a>
+                            <span class="result-date">21 July 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="results-grid">
+            <!-- Result Card 1 -->
+            <div class="result-card">
+                <div class="result-header result-header-blue">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10" stroke="white" stroke-width="1.5"/>
+                        <path d="M8 14L10 12L12 14L16 10" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Publications</span>
+                </div>
+                <div class="result-body">
+                    <div class="result-image">
+                        <img src="../Assets/news1.svg" alt="Resilience Index">
+                    </div>
+                    <div class="result-content">
+                        <p class="result-description">University Of Innsbruck - Department Of Management & Marketing - SME & Tourism</p>
+                        <div class="result-footer">
+                            <a href="#" class="btn-result-more">view more</a>
+                            <span class="result-date">21 July 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Result Card 2 -->
+            <div class="result-card">
+                <div class="result-header result-header-gold">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10" stroke="#5a4a1a" stroke-width="1.5"/>
+                        <path d="M8 14L10 12L12 14L16 10" stroke="#5a4a1a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Digital Resilience Platform (DRP)</span>
+                </div>
+                <div class="result-body">
+                    <div class="result-image">
+                        <img src="../Assets/news1.svg" alt="Digital Resilience Platform">
+                    </div>
+                    <div class="result-content">
+                        <p class="result-description">University Of Innsbruck - Department Of Management & Marketing - SME & Tourism</p>
+                        <div class="result-footer">
+                            <a href="#" class="btn-result-more">view more</a>
+                            <span class="result-date">21 July 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+<!-- Scroll to Top Button -->
+<button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+    <svg class="progress-ring" width="54" height="54" viewBox="0 0 54 54">
+        <circle class="progress-ring-bg" cx="27" cy="27" r="25" fill="none" stroke="#e0e0e0" stroke-width="3"/>
+        <circle class="progress-ring-circle" cx="27" cy="27" r="25" fill="none" stroke="#1578AE" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+    <svg class="arrow-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+        <path d="M10 16V4M10 4L4 10M10 4L16 10" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+</button>
+
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-content">
+            <!-- Logo Section -->
+            <div class="footer-logo">
+                <img src="../Assets/footer.svg" alt="ReMoDe Logo">
+            </div>
+            
+            <!-- Contact Section -->
+            <div class="footer-contact">
+                <h3 class="footer-title" data-translate="footer_contact">CONTACT</h3>
+                <div class="contact-info">
+                    <p>remode@info.com</p>
+                    <p>+995 55 55 55</p>
+                    <br>
+                    <p data-translate="footer_address">Adress line #22</p>
+                    <p data-translate="footer_city">City, Country</p>
+                </div>
+            </div>
+            
+            <!-- LinkedIn Section -->
+            <div class="footer-linkedin">
+                <a href="#" class="linkedin-item">
+                    <span class="linkedin-icon">in</span>
+                    <span>Scien</span>
+                </a>
+                <a href="#" class="linkedin-item">
+                    <span class="linkedin-icon">in</span>
+                    <span>Universität<br>Innsbruck</span>
+                </a>
+            </div>
+            
+            <!-- Supported By Section -->
+            <div class="footer-supported">
+                <h3 class="footer-title" data-translate="footer_supported">SUPPORTED BY</h3>
+                <div class="supported-content">
+                    <div class="appear-logo">
+                        <img src="../Assets/apear.svg" alt="APPEAR Logo">
+                    </div>
+                    <p class="supported-text" data-translate="footer_supported_text">The project is funded by the Austrian Partnership Programme in Higher Education and Research for Development – APPEAR. APPEAR is a programme of the Austrian Development Cooperation and is implemented by the OeAD.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<section class="end">
+    <p>© Created by Integrals</p>
+</section>
+
+
+
+<script src="../bootstrap-5.2.3-dist/js/bootstrap.bundle.min.js"></script>
+<script src="../index.js"></script>
+</body>
+</html>
